@@ -1,4 +1,4 @@
-[Arokrit Labs](https://arokrit.org) is an independent research and engineering initiative founded by [Lokesh Kumar N.](https://loke.sh), exploring and building technical systems across hardware, software, electronics, robotics, and intelligent systems.
+[AROKRIT™ Labs](https://arokrit.org) is an independent research and engineering initiative founded by [Lokesh Kumar N.](https://loke.sh), exploring and building technical systems across hardware, software, electronics, robotics, and intelligent systems.
 
 ## Active Projects
 
